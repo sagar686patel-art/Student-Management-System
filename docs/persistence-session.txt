@@ -1,0 +1,27 @@
+Student Management System
+Loaded 2 student record(s).
+
+===== STUDENT MANAGEMENT MENU =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. List unique courses
+7. Generate background summary
+0. Exit
+Choose an option:
+STUDENT RECORDS
+ID: 1002 | Name: Maya Shah | Course: Java Development | Age: 22 | Marks: 89.5
+ID: 1003 | Name: Mia Chen | Course: Data Science | Age: 20 | Marks: 95.0
+
+===== STUDENT MANAGEMENT MENU =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. List unique courses
+7. Generate background summary
+0. Exit
+Choose an option: Goodbye.
